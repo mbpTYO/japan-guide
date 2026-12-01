@@ -1,0 +1,63 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-label="Japan Shinkansen Cheat Sheet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0f6"/>
+      <stop offset="1" stop-color="#fce4ec"/>
+    </linearGradient>
+    <clipPath id="buddyClip">
+      <circle cx="860" cy="1300" r="55"/>
+    </clipPath>
+  </defs>
+  <rect width="1000" height="1500" fill="url(#bg)"/>
+  <rect x="60" y="60" width="880" height="1380" rx="48" fill="#ffffff" opacity="0.75"/>
+  <text x="500" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#e91e63">Japan Pocket Guide</text>
+  <text x="500" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-weight="700" fill="#4a2c3a">Japan Shinkansen</text>
+  <text x="500" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-weight="700" fill="#4a2c3a">Cheat Sheet</text>
+
+  <g transform="translate(120,420)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">1</text>
+    <rect x="78" y="-32" width="64" height="40" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <line x1="78" y1="-18" x2="142" y2="-18" stroke="#e91e63" stroke-width="3"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Choose region; book Smart EX<tspan x="180" dy="38">or JR-EAST.</tspan></text>
+  </g>
+  <g transform="translate(120,580)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">2</text>
+    <rect x="80" y="-30" width="60" height="40" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <path d="M80 -10 h60" stroke="#e91e63" stroke-width="3"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Reserve seats for groups,<tspan x="180" dy="38">holidays or luggage.</tspan></text>
+  </g>
+  <g transform="translate(120,740)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">3</text>
+    <rect x="80" y="-30" width="60" height="34" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <text x="110" y="-8" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#e91e63">160cm</text>
+    <text x="180" y="-4" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Bags over 160 cm need a baggage seat.</text>
+  </g>
+  <g transform="translate(120,900)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">4</text>
+    <rect x="78" y="-30" width="30" height="40" rx="4" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <rect x="116" y="-26" width="46" height="34" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Stack both tickets or<tspan x="180" dy="38">scan/tap at gate.</tspan></text>
+  </g>
+  <g transform="translate(120,1060)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">5</text>
+    <rect x="80" y="-34" width="60" height="46" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <circle cx="110" cy="-11" r="8" fill="#ffffff"/>
+    <text x="180" y="-4" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Keep ticket until exit; check car/seat.</text>
+  </g>
+
+  <!-- Guide Buddy -->
+  <g>
+    <circle cx="860" cy="1300" r="58" fill="#ffffff" stroke="#e91e63" stroke-width="4"/>
+    <image preserveAspectRatio="xMidYMin slice" x="805" y="1245" width="110" height="110" href="../images/buddy.jpg" clip-path="url(#buddyClip)"/>
+    <rect x="720" y="1235" width="130" height="42" rx="21" fill="#ffffff" stroke="#e91e63" stroke-width="3"/>
+    <text x="785" y="1262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#e91e63">Tap &amp; go!</text>
+    <path d="M845 1270 l15 20 -25 -6" fill="#ffffff" stroke="#e91e63" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <text x="500" y="1380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="600" fill="#9e9e9e">Japan Pocket Guide</text>
+</svg>
