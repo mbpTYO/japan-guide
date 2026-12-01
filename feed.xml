@@ -1,0 +1,39 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0">
+  <channel>
+    <title>Japan Pocket Guide Pins</title>
+    <link>https://mbptyo.github.io/japan-guide/</link>
+    <description>Pinterest pins for Japan Pocket Guide</description>
+    <language>en</language>
+    <item>
+      <title>Japan Shinkansen Cheat Sheet</title>
+      <link>https://mbptyo.github.io/japan-guide/pages/shinkansen.html</link>
+      <guid isPermaLink="true">https://mbptyo.github.io/japan-guide/pages/shinkansen.html</guid>
+      <description>Ride the Shinkansen by choosing your region and booking on Smart EX or JR-EAST Train Reservation. Reserve seats for groups, holidays, or large luggage, and keep your ticket until you exit. Measure your bags because oversized luggage needs a baggage seat.
+
+#JapanTravel #Shinkansen #BulletTrain #JapanTips #TravelJapan</description>
+      <pubDate>Tue, 01 Dec 2026 22:55:01 +0000</pubDate>
+      <enclosure url="https://mbptyo.github.io/japan-guide/pins/shinkansen.png" type="image/png"/>
+    </item>
+    <item>
+      <title>Japan Train Transfer Cheat Sheet</title>
+      <link>https://mbptyo.github.io/japan-guide/pages/train-transfer.html</link>
+      <guid isPermaLink="true">https://mbptyo.github.io/japan-guide/pages/train-transfer.html</guid>
+      <description>Changing trains in Japan is easy when you plan ahead and follow the transfer signs. Save your route, keep your IC card ready, and allow extra time at big stations. Ask station staff if you are unsure.
+
+#JapanTravel #TrainTransfer #TokyoTrains #JapanTips #TravelHacks</description>
+      <pubDate>Tue, 01 Dec 2026 22:55:00 +0000</pubDate>
+      <enclosure url="https://mbptyo.github.io/japan-guide/pins/train-transfer.png" type="image/png"/>
+    </item>
+    <item>
+      <title>Japan IC Card Cheat Sheet</title>
+      <link>https://mbptyo.github.io/japan-guide/pages/ic-card.html</link>
+      <guid isPermaLink="true">https://mbptyo.github.io/japan-guide/pages/ic-card.html</guid>
+      <description>An IC card lets you tap in and out of trains and buses and pay at shops across Japan. Pick a tourist card with no deposit for short trips, charge it with cash, and remember it may not cover Shinkansen or limited express rides. Check the expiry and refund rules before you leave Japan.
+
+#JapanTravel #ICCard #Suica #PASMO #JapanTips</description>
+      <pubDate>Tue, 01 Dec 2026 22:54:59 +0000</pubDate>
+      <enclosure url="https://mbptyo.github.io/japan-guide/pins/ic-card.png" type="image/png"/>
+    </item>
+  </channel>
+</rss>
