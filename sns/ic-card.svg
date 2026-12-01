@@ -1,0 +1,78 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-label="Japan IC Card Cheat Sheet">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0f6"/>
+      <stop offset="1" stop-color="#fce4ec"/>
+    </linearGradient>
+    <clipPath id="buddyClip">
+      <circle cx="860" cy="1300" r="55"/>
+    </clipPath>
+  </defs>
+  <rect width="1000" height="1500" fill="url(#bg)"/>
+  <rect x="60" y="60" width="880" height="1380" rx="48" fill="#ffffff" opacity="0.75"/>
+  <text x="500" y="150" text-anchor="middle" font-family="system-ui, sans-serif" font-size="34" font-weight="700" fill="#e91e63">Japan Pocket Guide</text>
+  <text x="500" y="230" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-weight="700" fill="#4a2c3a">Japan IC Card</text>
+  <text x="500" y="300" text-anchor="middle" font-family="Georgia, serif" font-size="62" font-weight="700" fill="#4a2c3a">Cheat Sheet</text>
+
+  <!-- tip 1 -->
+  <g transform="translate(120,380)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">1</text>
+    <rect x="90" y="-30" width="60" height="40" rx="8" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <rect x="100" y="-20" width="40" height="20" rx="4" fill="#ffffff"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Pick a tourist card (no deposit)<tspan x="180" dy="38">for short trips.</tspan></text>
+  </g>
+  <!-- tip 2 -->
+  <g transform="translate(120,540)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">2</text>
+    <rect x="78" y="-34" width="72" height="52" rx="8" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <circle cx="114" cy="-8" r="10" fill="#ffffff"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Buy at airport/station machines;<tspan x="180" dy="38">passport for ICOCA.</tspan></text>
+  </g>
+  <!-- tip 3 -->
+  <g transform="translate(120,700)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">3</text>
+    <rect x="85" y="-24" width="50" height="34" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <path d="M145 -8 h30" stroke="#e91e63" stroke-width="4" stroke-linecap="round"/>
+    <path d="M165 -18 l14 10 -14 10" fill="none" stroke="#e91e63" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="180" y="-4" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Tap the same card/device in and out.</text>
+  </g>
+  <!-- tip 4 -->
+  <g transform="translate(120,860)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">4</text>
+    <circle cx="110" cy="-8" r="24" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <text x="110" y="0" text-anchor="middle" font-family="system-ui, sans-serif" font-size="24" font-weight="700" fill="#e91e63">¥</text>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Charge with cash;<tspan x="180" dy="38">max ¥20,000 balance.</tspan></text>
+  </g>
+  <!-- tip 5 -->
+  <g transform="translate(120,1020)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">5</text>
+    <rect x="80" y="-34" width="60" height="52" rx="6" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <line x1="80" y1="-20" x2="140" y2="-20" stroke="#e91e63" stroke-width="3"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">Tourist PASMO lasts 28 days;<tspan x="180" dy="38">no refunds.</tspan></text>
+  </g>
+  <!-- tip 6 -->
+  <g transform="translate(120,1180)">
+    <circle cx="0" cy="0" r="46" fill="#e91e63"/>
+    <text x="0" y="14" text-anchor="middle" font-family="system-ui, sans-serif" font-size="40" font-weight="700" fill="#ffffff">6</text>
+    <rect x="78" y="-28" width="76" height="30" rx="15" fill="#f8bbd0" stroke="#e91e63" stroke-width="3"/>
+    <circle cx="92" cy="-13" r="6" fill="#ffffff"/>
+    <circle cx="140" cy="-13" r="6" fill="#ffffff"/>
+    <text x="180" y="-22" font-family="system-ui, sans-serif" font-size="34" font-weight="600" fill="#4a2c3a">IC may not cover Shinkansen<tspan x="180" dy="38">or limited express.</tspan></text>
+  </g>
+
+  <!-- Guide Buddy -->
+  <g>
+    <circle cx="860" cy="1300" r="58" fill="#ffffff" stroke="#e91e63" stroke-width="4"/>
+    <image preserveAspectRatio="xMidYMin slice" x="805" y="1245" width="110" height="110" href="../images/buddy.jpg" clip-path="url(#buddyClip)"/>
+    <rect x="720" y="1235" width="130" height="42" rx="21" fill="#ffffff" stroke="#e91e63" stroke-width="3"/>
+    <text x="785" y="1262" text-anchor="middle" font-family="system-ui, sans-serif" font-size="22" font-weight="700" fill="#e91e63">Tap &amp; go!</text>
+    <path d="M845 1270 l15 20 -25 -6" fill="#ffffff" stroke="#e91e63" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+
+  <text x="500" y="1380" text-anchor="middle" font-family="system-ui, sans-serif" font-size="28" font-weight="600" fill="#9e9e9e">Japan Pocket Guide</text>
+</svg>
