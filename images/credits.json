@@ -201,5 +201,47 @@
   "license": "CC0",
   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
   "source": "https://commons.wikimedia.org/wiki/File:Hanayu_Sento_Entrance.jpg"
+ },
+ "cash-atm-1.jpg": {
+  "title": "File:5 Yen gold coin 1873.jpg",
+  "artist": "JFS at Japanese Wikipedia",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:5_Yen_gold_coin_1873.jpg"
+ },
+ "cash-atm-2.jpg": {
+  "title": "File:Yen 2.jpg",
+  "artist": "Astelus",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Yen_2.jpg"
+ },
+ "quiet-train-1.png": {
+  "title": "File:Tokyo subway car interior in 2014.png",
+  "artist": "Tim Adams",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo_subway_car_interior_in_2014.png"
+ },
+ "quiet-train-2.jpg": {
+  "title": "File:Toei Subway 10-000 series 6th-batch interior 5 20170602.jpg",
+  "artist": "Cfktj1596",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toei_Subway_10-000_series_6th-batch_interior_5_20170602.jpg"
+ },
+ "shoes-off-1.jpg": {
+  "title": "File:Minatoyama-onsen 湊山温泉下駄箱 C263002.jpg",
+  "artist": "海野碁仙堂",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Minatoyama-onsen_%E6%B9%8A%E5%B1%B1%E6%B8%A9%E6%B3%89%E4%B8%8B%E9%A7%84%E7%AE%B1_C263002.jpg"
+ },
+ "shoes-off-2.jpg": {
+  "title": "File:Hitane es.entryway.jpg",
+  "artist": "Douglas P Perkins (Douglaspperkins (talk))",
+  "license": "CC BY 3.0",
+  "license_url": "https://creativecommons.org/licenses/by/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Hitane_es.entryway.jpg"
  }
 }
