@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://mbptyo.github.io/japan-guide/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://mbptyo.github.io/japan-guide/pages/avoid-crowds.html</loc>
@@ -27,6 +27,10 @@
   <url>
     <loc>https://mbptyo.github.io/japan-guide/pages/izakaya.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mbptyo.github.io/japan-guide/pages/kabuki.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://mbptyo.github.io/japan-guide/pages/local-bus.html</loc>
@@ -65,12 +69,20 @@
     <lastmod>2026-12-03</lastmod>
   </url>
   <url>
+    <loc>https://mbptyo.github.io/japan-guide/pages/sumo.html</loc>
+    <lastmod>2026-12-04</lastmod>
+  </url>
+  <url>
     <loc>https://mbptyo.github.io/japan-guide/pages/tattoo-onsen.html</loc>
     <lastmod>2026-12-02</lastmod>
   </url>
   <url>
     <loc>https://mbptyo.github.io/japan-guide/pages/taxi.html</loc>
     <lastmod>2026-12-02</lastmod>
+  </url>
+  <url>
+    <loc>https://mbptyo.github.io/japan-guide/pages/tea-ceremony.html</loc>
+    <lastmod>2026-12-04</lastmod>
   </url>
   <url>
     <loc>https://mbptyo.github.io/japan-guide/pages/train-transfer.html</loc>
