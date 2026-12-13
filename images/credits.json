@@ -768,5 +768,19 @@
   "license": "CC BY 3.0",
   "license_url": "https://creativecommons.org/licenses/by/3.0",
   "source": "https://commons.wikimedia.org/wiki/File:Shoe_locker.jpg"
+ },
+ "pharmacy-1.jpg": {
+  "title": "File:Advertisement of Drugstore in Hyogo Japan at Swine Flu.jpg",
+  "artist": "Corpse Reviver",
+  "license": "CC BY-SA 3.0",
+  "license_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+  "source": "https://commons.wikimedia.org/wiki/File:Advertisement_of_Drugstore_in_Hyogo_Japan_at_Swine_Flu.jpg"
+ },
+ "pharmacy-2.jpg": {
+  "title": "File:Tsuruha Drug Hikone.jpg",
+  "artist": "運動会プロテインパワー",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tsuruha_Drug_Hikone.jpg"
  }
 }
