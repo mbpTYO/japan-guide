@@ -782,5 +782,33 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Tsuruha_Drug_Hikone.jpg"
+ },
+ "seasons-1.jpg": {
+  "title": "File:White blossoms in front of Tokyo Skytree.jpg",
+  "artist": "Arne Voss",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:White_blossoms_in_front_of_Tokyo_Skytree.jpg"
+ },
+ "seasons-2.jpg": {
+  "title": "File:Cherry Blossoms, Tokyo - dancing LCCN2014718270.jpg",
+  "artist": "Bain News Service, publisher",
+  "license": "Public domain",
+  "license_url": "",
+  "source": "https://commons.wikimedia.org/wiki/File:Cherry_Blossoms,_Tokyo_-_dancing_LCCN2014718270.jpg"
+ },
+ "toilet-1.jpg": {
+  "title": "File:Toilet control panel (4465753787).jpg",
+  "artist": "David Pursehouse from Kawasaki, Japan",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toilet_control_panel_(4465753787).jpg"
+ },
+ "toilet-2.jpg": {
+  "title": "File:Toilet control panel 2010 (4465753919).jpg",
+  "artist": "David Pursehouse from Kawasaki, Japan",
+  "license": "CC BY 2.0",
+  "license_url": "https://creativecommons.org/licenses/by/2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Toilet_control_panel_2010_(4465753919).jpg"
  }
 }
