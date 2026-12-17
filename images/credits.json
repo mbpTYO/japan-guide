@@ -810,5 +810,19 @@
   "license": "CC BY 2.0",
   "license_url": "https://creativecommons.org/licenses/by/2.0",
   "source": "https://commons.wikimedia.org/wiki/File:Toilet_control_panel_2010_(4465753919).jpg"
+ },
+ "architecture-walk-1.jpg": {
+  "title": "File:Interior of the Tokyo International Forum Glass Building, Japan.jpg",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Tokyo_International_Forum_Glass_Building,_Japan.jpg"
+ },
+ "architecture-walk-2.jpg": {
+  "title": "File:Interior of the Tokyo International Forum glass building with roller shades in Japan.jpg",
+  "artist": "Basile Morin",
+  "license": "CC BY-SA 4.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Tokyo_International_Forum_glass_building_with_roller_shades_in_Japan.jpg"
  }
 }
