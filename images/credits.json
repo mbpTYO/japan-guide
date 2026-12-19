@@ -824,5 +824,19 @@
   "license": "CC BY-SA 4.0",
   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
   "source": "https://commons.wikimedia.org/wiki/File:Interior_of_the_Tokyo_International_Forum_glass_building_with_roller_shades_in_Japan.jpg"
+ },
+ "photo-manners-1.jpg": {
+  "title": "File:Tokyo Tower, Minato City.jpg",
+  "artist": "David Kernan",
+  "license": "CC BY 4.0",
+  "license_url": "https://creativecommons.org/licenses/by/4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower,_Minato_City.jpg"
+ },
+ "photo-manners-2.jpg": {
+  "title": "File:Tokyo Tower at night 2.JPG",
+  "artist": "kakidai",
+  "license": "CC BY-SA 3.0",
+  "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Tokyo_Tower_at_night_2.JPG"
  }
 }
