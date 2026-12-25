@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="1500" viewBox="0 0 1000 1500" role="img" aria-label="What to Do in an Earthquake">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fff0f6"/>
+      <stop offset="1" stop-color="#fce4ec"/>
+    </linearGradient>
+    <clipPath id="buddyClip"><circle cx="858" cy="1368" r="48"/></clipPath>
+  </defs>
+  <rect width="1000" height="1500" fill="url(#bg)"/>
+  <rect x="40" y="40" width="920" height="1420" rx="48" fill="#ffffff" opacity="0.85"/>
+  <image x="90" y="84" width="820" height="872" preserveAspectRatio="xMidYMid slice" href="../images/earthquake-1.jpg"/>
+  <text x="90" y="1012" font-family="system-ui, sans-serif" font-size="26" font-weight="700" fill="#e91e63" letter-spacing="2">Japan Pocket Guide</text>
+  <text x="90" y="1078" font-family="Georgia, serif" font-size="50" font-weight="700" fill="#4a2c3a">What to Do in an<tspan x="90" dy="60">Earthquake</tspan></text>
+  <circle cx="112" cy="1204" r="18" fill="#e91e63"/>
+  <text x="112" y="1212" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">1</text>
+  <text x="148" y="1212" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a2c3a">Indoors, get under a sturdy table.</text>
+  <circle cx="112" cy="1240" r="18" fill="#e91e63"/>
+  <text x="112" y="1248" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">2</text>
+  <text x="148" y="1248" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a2c3a">Protect your head. Don't run outside.</text>
+  <circle cx="112" cy="1276" r="18" fill="#e91e63"/>
+  <text x="112" y="1284" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">3</text>
+  <text x="148" y="1284" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a2c3a">On a train, hold on to a strap or handrail.</text>
+  <circle cx="112" cy="1312" r="18" fill="#e91e63"/>
+  <text x="112" y="1320" text-anchor="middle" font-family="system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">4</text>
+  <text x="148" y="1320" font-family="system-ui, sans-serif" font-size="24" font-weight="600" fill="#4a2c3a">At a station, follow staff instructions.</text>
+  <g>
+    <circle cx="858" cy="1368" r="48" fill="#ffffff" stroke="#e91e63" stroke-width="4"/>
+    <image x="810" y="1320" width="96" height="96" preserveAspectRatio="xMidYMin slice" href="../images/buddy.jpg" clip-path="url(#buddyClip)"/>
+    <rect x="588" y="1348" width="230" height="40" rx="20" fill="#ffffff" stroke="#e91e63" stroke-width="3"/>
+    <text x="703" y="1374" text-anchor="middle" font-family="system-ui, sans-serif" font-size="20" font-weight="700" fill="#e91e63">Protect your head</text>
+    <path d="M818 1372 l12 18 -22 -6" fill="#ffffff" stroke="#e91e63" stroke-width="3" stroke-linejoin="round"/>
+  </g>
+  <text x="90" y="1412" font-family="system-ui, sans-serif" font-size="22" fill="#8a7a80">Photo: Pieria(Uploader and Photographer) / Public domain /</text>
+  <text x="90" y="1438" font-family="system-ui, sans-serif" font-size="22" fill="#8a7a80">Wikimedia Commons</text>
+</svg>
